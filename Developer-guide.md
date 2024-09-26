@@ -1,8 +1,3 @@
-# Language
-DSL is built using Langium. It is well document on [Langium website](https://langium.org/), and it is also open-source on [github](https://github.com/eclipse-langium/langium).
-
-The code base is created using [***yo generator*** for langium](https://yeoman.io/generators/) version [3.2.0](https://www.npmjs.com/package/langium/v/3.2.0).
-
 # Build
   - Install Node.js (this project is tested with v22.9.0, but it can work with versions 16....)
   - Position terminal inside repository directory
@@ -35,3 +30,8 @@ File ****.vsix*** will appear in project folder. You can install it in VSCode:
 ![image](https://github.com/user-attachments/assets/29768f76-d3c1-406c-b234-cf2c05fd5e42)
 
 For more information refer to [***Publishing Extensions*** official VSCode guide](https://code.visualstudio.com/api/working-with-extensions/publishing-extension).
+
+# Language
+DSL is built using Langium. It is well document on [Langium website](https://langium.org/), and it is also open-source on [github](https://github.com/eclipse-langium/langium).
+
+The code base is created using [***yo generator*** for langium](https://yeoman.io/generators/) version [3.2.0](https://www.npmjs.com/package/langium/v/3.2.0).

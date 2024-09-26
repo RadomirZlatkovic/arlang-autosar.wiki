@@ -1,8 +1,3 @@
-# Language
-DSL is built using Langium. It is well document on [Langium website](https://langium.org/), and it is also open-source on [github](https://github.com/eclipse-langium/langium).
-
-The code base is created using [***yo generator*** for langium](https://yeoman.io/generators/) version [3.2.0](https://www.npmjs.com/package/langium/v/3.2.0).
-
 # Translation ARXML -> Arlang
 Additional metadata files (*.json* files inside *.arlang* folder) are created alongside Arlang files. They are needed to modify ARXML files. Without it, only new elements can be appended.
 

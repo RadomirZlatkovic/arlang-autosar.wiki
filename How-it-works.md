@@ -1,7 +1,7 @@
 # Language
 DSL is built using Langium. It is well document on [Langium website](https://langium.org/), and it is also open-source on [github](https://github.com/eclipse-langium/langium).
 
-The code base is created using yo generator for langium version [3.2.0](https://www.npmjs.com/package/langium/v/3.2.0).
+The code base is created using [***yo generator*** for langium](https://yeoman.io/generators/) version [3.2.0](https://www.npmjs.com/package/langium/v/3.2.0).
 
 # GUI
 When you install extension, new View Container is shown, and opening it reveals welcome views for guiding the user.

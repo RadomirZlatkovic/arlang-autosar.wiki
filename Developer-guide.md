@@ -1,0 +1,16 @@
+# Build
+  - Install Node.js (this project is tested with v22.9.0, but it can work with versions 16....)
+  - Position terminal inside this directory
+  - Execute following commands:
+    - npm install *(this will install dependencies into node_modules)*
+    - npm run langium:generate *(this will generate files from arlang.langium file)*
+    - npm run build
+    - npm run bundle *(optional - this will reduce the size of the extension and make it faster)*
+
+# Try
+  - Press F5 *(it will open new VSCode instance with included extension*)
+  - You can create file with .arlang extension and start writing code
+
+# Optional
+  - if you want to try language in the web:
+    - npm run bundle:serve *(this will show ip address with port, open it in the browser)*

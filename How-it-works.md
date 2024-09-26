@@ -1,10 +1,10 @@
 # Language
-DSL is built using Langium. It is well document on [Langium website](https://langium.org/), and it is also opensourced on [github](https://github.com/eclipse-langium/langium).
+DSL is built using Langium. It is well document on [Langium website](https://langium.org/), and it is also open-source on [github](https://github.com/eclipse-langium/langium).
 
-Code base is created using yo generator for langium version [3.2.0](https://www.npmjs.com/package/langium/v/3.2.0).
+The code base is created using yo generator for langium version [3.2.0](https://www.npmjs.com/package/langium/v/3.2.0).
 
 # GUI
-When you install extension, new View Container is shown and opening it reveals welcome views for guiding the user.
+When you install extension, new View Container is shown, and opening it reveals welcome views for guiding the user.
 
 ![ViewContainer](https://github.com/user-attachments/assets/01a83df9-622f-4606-9f5e-cf1b4defdcff)
 
@@ -25,17 +25,17 @@ Selected folders will be marked.
 
 # Write language
 
-Create file with .arlang extension and start writing.
+Create file with ***.arlang*** extension and start writing.
 
 ![image](https://github.com/user-attachments/assets/6e640b5b-ef6c-4d8f-a19a-e0804ec3e1f0)
 
 # Translate Arlang to ARXML
 
-After you are done making changes in arlang files, you can translate it to ARXML. To do that, navigate to Arlang View Container and press Arlang To Arxml Transformation button
+After you are done making changes in Arlang files, you can translate it to ARXML. To do that, navigate to Arlang View Container and press ***Arlang To Arxml Transformation button***
 
 ![ArlangToArxmlTranslateButton](https://github.com/user-attachments/assets/a55577d6-224c-4f10-b340-2b858ec5673a)
 
-or right click on Arlang folder and select Transform Arlang files to ARXML files
+or right-click on ***Arlang project folder*** and select ***Transform Arlang files to ARXML files***
 
 ![image](https://github.com/user-attachments/assets/25f6e8dc-cafd-4edf-b7cd-db3d2062151a)
 
@@ -45,5 +45,12 @@ ARXML files will be generated and Arlang files will be regenerated so that they 
 
 # Starting from existing ARXML files
 
+Similarly, you can edit existing ARXML files using Arlang files, by choosing the ***Transform ARXML files to Arlang files button***
 
+![image](https://github.com/user-attachments/assets/cefebbfe-70a3-4866-abbe-96d7ac1e272d)
 
+or right-click ***Target Project folder*** and choose ***Transform ARXML files to Arlang files***
+
+![image](https://github.com/user-attachments/assets/35a33c76-d6ba-449a-a25a-ac8a894ee3b4)
+
+After that, you can edit Arlang files and transform Arlang to ARXML to reflect changes.

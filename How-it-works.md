@@ -14,7 +14,7 @@ To begin working you must ***add folder to workspace*** which contains ARXML fil
 ![WorkspaceAddedFolders](https://github.com/user-attachments/assets/39c6968d-2247-4192-b9b0-c6cb44cf8a4e)
 
 
-To mark folder as target or Arlang, right click on desired folder and click ***Select as Target project folder*** or ***Select as Arlang project folder***.
+To mark folder as Target or Arlang, right click on desired folder and click ***Select as Target project folder*** or ***Select as Arlang project folder***.
 
 ![WorkspaceTargetFolderSelection](https://github.com/user-attachments/assets/e12dca4f-3d4c-4262-8f2f-7ecdf30e34be)
 

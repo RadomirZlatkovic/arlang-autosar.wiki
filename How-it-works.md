@@ -19,8 +19,31 @@ To mark folder as target or Arlang, right click on desired folder and click ***S
 ![WorkspaceTargetFolderSelection](https://github.com/user-attachments/assets/e12dca4f-3d4c-4262-8f2f-7ecdf30e34be)
 
 
-Selected folders will they be marked.
+Selected folders will be marked.
 
 ![WorkspaceFoldersSelected](https://github.com/user-attachments/assets/63e3f761-f43a-4140-b810-a8bf1f9efce1)
+
+# Write language
+
+Create file with .arlang extension and start writing.
+
+![image](https://github.com/user-attachments/assets/6e640b5b-ef6c-4d8f-a19a-e0804ec3e1f0)
+
+# Translate Arlang to ARXML
+
+After you are done making changes in arlang files, you can translate it to ARXML. To do that, navigate to Arlang View Container and press Arlang To Arxml Transformation button
+
+![ArlangToArxmlTranslateButton](https://github.com/user-attachments/assets/a55577d6-224c-4f10-b340-2b858ec5673a)
+
+or right click on Arlang folder and select Transform Arlang files to ARXML files
+
+![image](https://github.com/user-attachments/assets/25f6e8dc-cafd-4edf-b7cd-db3d2062151a)
+
+ARXML files will be generated and Arlang files will be regenerated so that they are in sync with new ARXML files.
+
+![image](https://github.com/user-attachments/assets/e1586d8c-8233-4f1b-b5aa-843c5fbf0a60)
+
+# Starting from existing ARXML files
+
 
 

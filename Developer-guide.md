@@ -1,6 +1,6 @@
 # Build
   - Install Node.js (this project is tested with v22.9.0, but it can work with versions 16....)
-  - Position terminal inside this directory
+  - Position terminal inside repository directory
   - Execute following commands:
     - npm install *(this will install dependencies into node_modules)*
     - npm run langium:generate *(this will generate files from arlang.langium file)*

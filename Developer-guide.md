@@ -14,3 +14,16 @@
 # Optional
   - if you want to try language in the web:
     - npm run bundle:serve *(this will show ip address with port, open it in the browser)*
+
+# Package/Publish extension
+Install vsce:
+  -  npm install -g @vscode/vsce
+Execute in project folder
+  -  vsce package
+
+File ****.vsix*** will appear in project folder. You can install it in VSCode:
+
+![image](https://github.com/user-attachments/assets/29768f76-d3c1-406c-b234-cf2c05fd5e42)
+
+For more information refer to [***Publishing Extensions*** official VSCode guide](https://code.visualstudio.com/api/working-with-extensions/publishing-extension).
+
